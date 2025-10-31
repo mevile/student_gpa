@@ -1,0 +1,41 @@
+def calculate_student_gpa(ID):
+    for student in students_list:
+        if student['student_id'] == ID:
+            grades=student['grades']
+            gpa=sum(grades)
+            gpa=gpa/len(grades)
+            return gpa
+                
+    
+ 
+students_list = [
+  {
+     'student_id':'1' ,
+     'name':'mohammad' ,
+     'grades': [20,10,19]
+  },
+  {
+     'student_id':'2' ,
+     'name':'arsalan' ,
+     'grades': [19,13,17]
+  },
+  {
+     'student_id':'3' ,
+     'name':'ali' ,
+     'grades':[13,8,12]
+  },
+  {
+     'student_id':'4' ,
+     'name':'hamed' ,
+     'grades': [7,0,16]
+  }
+ ]
+
+
+
+for student in students_list:
+    ID= student['student_id']
+    gpa=calculate_student_gpa(ID)
+    name=student['name']
+    print(f'Name:{name}\nStudentID:{ID}\nGPA:{gpa}\n\n\n')
+    
